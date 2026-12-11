@@ -1,0 +1,45 @@
+
+PROJECT CONCLUSION
+
+This project compared three machine learning approaches using
+the Adult Income Dataset.
+
+1. LOGISTIC REGRESSION:
+Logistic Regression was used as a supervised classification
+algorithm to predict whether an individual's income is
+above or below $50K.
+
+Accuracy: 0.8477
+Precision: 0.7258
+Recall: 0.5848
+F1 Score: 0.6477
+ROC-AUC: 0.9020
+
+2. RANDOM FOREST:
+Random Forest was used as another supervised classification
+algorithm. It combines multiple decision trees to make predictions.
+
+Accuracy: 0.8546
+Precision: 0.7238
+Recall: 0.6348
+F1 Score: 0.6764
+ROC-AUC: 0.9006
+
+3. K-MEANS CLUSTERING:
+K-Means was applied to group individuals based on their
+features without using the income target during clustering.
+
+Number of Clusters: 2
+Silhouette Score: 0.1070
+
+4. FINAL MODEL RECOMMENDATION:
+Based on the F1 Score, Random Forest achieved the
+best result among the two supervised models.
+
+The project demonstrates the use of supervised and
+unsupervised machine learning techniques, data preprocessing,
+model evaluation, and comparative analysis.
+
+Note: The best model is selected based on F1 Score.
+The final choice may also depend on the business importance
+of precision, recall, and prediction costs.
